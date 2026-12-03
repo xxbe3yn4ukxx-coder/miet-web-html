@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+body {
+  background: #2a2a2a;
+  font-size: 14px;
+  font-family: "Inter", system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.container {
+  width: 84%;
+  max-width: 1160px;
+  margin-inline: auto;
+}
+
+/* Шапка */
+header {
+  background: white;
+}
+
+.header,
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.actions,
+.groups {
+  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+}
+
+.header {
+  align-items: center;
+  min-height: 84px;
+  padding-block: 16px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.about {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.menu,
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+}
+
+.pages {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #00AB55;
+}
+
+.button {
+  padding: 9px 16px;
+  border-radius: 9px;
+  background: #00ab55;
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Футер */
+footer {
+  margin-top: 40px;
+  padding: 76px 0 42px;
+  background: #f9fcfa;
+}
+
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.groups > section {
+  flex: 1 1 150px;
+  min-width: 0;
+}
+
+.columns h2 {
+  margin-bottom: 20px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.groups li + li {
+  margin-top: 14px;
+}
+
+.about p {
+  max-width: 250px;
+  margin-top: 26px;
+}
+
+.social {
+  gap: 10px;
+  margin-top: 36px;
+}
+
+.copyright {
+  margin-top: 74px;
+  font-size: 12px;
+}
